@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-nyx-black text-nyx-text;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-nyx-accent text-white rounded font-mono text-sm
+           hover:bg-indigo-600 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-danger {
+    @apply px-4 py-2 bg-nyx-error text-white rounded font-mono text-sm
+           hover:bg-red-600 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-success {
+    @apply px-4 py-2 bg-nyx-success text-white rounded font-mono text-sm
+           hover:bg-emerald-600 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .panel {
+    @apply bg-nyx-panel border border-gray-800 rounded-lg;
+  }
+  
+  .panel-header {
+    @apply px-4 py-2 border-b border-gray-800 font-mono text-xs uppercase tracking-wider text-gray-400;
+  }
+  
+  .input-field {
+    @apply bg-black border border-gray-700 rounded px-3 py-2 text-sm font-mono
+           focus:border-nyx-accent focus:outline-none transition-colors;
+  }
+  
+  .badge {
+    @apply px-2 py-0.5 rounded text-xs font-mono font-bold;
+  }
+  
+  .badge-long {
+    @apply badge bg-emerald-900/50 text-emerald-400 border border-emerald-700;
+  }
+  
+  .badge-short {
+    @apply badge bg-rose-900/50 text-rose-400 border border-rose-700;
+  }
+  
+  .badge-neutral {
+    @apply badge bg-gray-800 text-gray-400 border border-gray-700;
+  }
+  
+  .status-dot {
+    @apply w-2 h-2 rounded-full;
+  }
+  
+  .status-online {
+    @apply status-dot bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.8)];
+  }
+  
+  .status-offline {
+    @apply status-dot bg-red-500;
+  }
+  
+  .status-warning {
+    @apply status-dot bg-amber-500 animate-pulse;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent;
+  }
+  
+  .glow-accent {
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+  }
+  
+  .glow-success {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.5);
+  }
+  
+  .glow-error {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+  }
+}
